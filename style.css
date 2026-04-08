@@ -1,0 +1,164 @@
+/* RESET */
+*
+/* NAVBAR LOGO & TEXT */
+.navbar-brand span {
+  font-size: 20px;
+  color: #fff;
+}
+
+/* SVG LOGO */
+.navbar-brand svg {
+  border-radius: 50%;
+}
+
+/* CART BUTTON BADGE */
+.btn-outline-light .badge {
+  font-size: 12px;
+}
+
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.nav-link {
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* SLIDER */
+.carousel-item img 
+  height: 400px;
+  object-fit: cover;
+
+  /* Slider Image Styling */
+.carousel-item img {
+  height: 400px;           /* Default height for desktop */
+  object-fit: cover;       /* Maintain aspect ratio, crop overflow */
+}
+
+/* Carousel Caption */
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.4); /* Semi-transparent black background for readability */
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* Caption Heading */
+.carousel-caption h5 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+/* Caption Paragraph */
+.carousel-caption p {
+  font-size: 16px;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* Controls (arrows) bigger */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  width: 50px;
+  height: 50px;
+}
+
+/* Responsive Slider for mobile */
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 250px;
+  }
+
+  .carousel-caption h5 {
+    font-size: 20px;
+  }
+
+  .carousel-caption p {
+    font-size: 14px;
+  }
+
+  /* Reduce padding on small screens */
+  .carousel-caption {
+    padding: 8px;
+  }
+}
+
+
+/* CONTENT SECTION */
+.content-box {
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.content-box h3 {
+  margin-bottom: 15px;
+}
+
+.content-box:hover {
+  background: #e9ecef;
+  transform: translateY(-8px);
+}
+
+/* CONTACT FORM */
+form input,
+form textarea {
+  border-radius: 8px !important;
+}
+
+form button {
+  padding: 10px 25px;
+  border-radius: 8px;
+}
+
+/* GOOGLE MAP */
+iframe {
+  width: 100%;
+  border: none;
+}
+
+/* FOOTER */
+footer {
+  background: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 250px;
+  }
+
+  .content-box {
+    margin-bottom: 15px;
+  }
+}
